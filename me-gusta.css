@@ -1,0 +1,58 @@
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+    
+}
+.feed{ margin-left: 30%;
+
+}
+.inicio{background-color: rgb(39, 3, 68);
+        color: aliceblue;
+height: 50px;
+margin-top: 0;
+padding-top: 0;
+text-align: center;
+}
+.cuerpo{display: flex;
+    gap: 10px;
+}
+.tadeo{
+    flex: 1;
+    gap: 10px;
+    flex-direction: column;
+    border: 5px solid rgb(57, 5, 84);
+    gap: 10px; 
+    padding: 10px;
+}
+
+img{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+.arale{ display:flex;
+    border: 5px solid rgb(57, 5, 84);
+    gap: 20px;
+    padding: 10px;
+    flex: 2;
+    justify-content:space-between ;
+}
+.yuri{ display:flex;
+    border: 5px solid rgb(57, 5, 84);
+    gap: 20px;
+    padding: 10px;
+    flex: 2;
+    justify-content: space-between;
+}
+.chelsea{ display:flex;
+    border: 5px solid rgb(57, 5, 84);
+    gap: 20px;
+    padding: 10px;
+    flex: 2;
+    justify-content: space-between;
+}
+.megusta { text-align: center;
+    width: 100px;
+    height: 50px;
+    background-color: rgb(195, 150, 237);
+}
